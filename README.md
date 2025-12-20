@@ -1,7 +1,14 @@
 # 🧙‍♂️ Interactive Package Cleanup Wizard🧙‍♂️
 
+![alt text](image.png)
 
 CLI tool that helps you find and remove heavy system bloat without breaking your OS. It scans your packages, sorts them by size, and guides you through a batch review process with a nice terminal UI.
+
+## 🧹 One-Line Run  ✨
+
+wget -qO- https://raw.githubusercontent.com/James-Cherished/Linux-Package-Cleanup-Wizard/main/package-cleanup-wizard.sh | bash
+
+Run the wizard directly without installing anything.
 
 ## ✨ Features
 
@@ -16,16 +23,6 @@ CLI tool that helps you find and remove heavy system bloat without breaking your
 - **🎨 Beautiful UI:** Spinners, progress bars, and color-coded status indicators.
     
 - **📝 Auto-Logging:** Automatically saves `packages-by-size.txt` and removal logs to your current directory.
-    
-
-## 🚀  Quick Start
-
-## 🧹 One-Line Run  ✨
-
-Run the wizard directly without installing anything:
-
-wget -qO- https://raw.githubusercontent.com/James-Cherished/Linux-Package-Cleanup-Wizard/main/package-cleanup-wizard.sh | bash
-
 
 
 
@@ -48,11 +45,7 @@ wget -qO- https://raw.githubusercontent.com/James-Cherished/Linux-Package-Cleanu
 3. **Confirm:** Review your "Kill List" and confirm deletion.
     
 4. **Cleanup:** The script runs `apt purge` and automatically handles `autoremove` to clean dependencies.
-    
 
-## 🖼️ Screenshots
-
-![alt text](image.png)
 
 ## ⚠️ Disclaimer
 
